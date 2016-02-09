@@ -17,7 +17,7 @@ The following hardware is supported at present.
 * Zebra printers, via serial port.
 * 2D Barcode scanner, usb.
 * Digital scales with serial ports.
-* Rasbberry PI for print servers, scale servers.
+* Rasbberry PI for print servers, scale servers. [Setup instructions here.](http://github.com)
 * Any terminals running Google Chrome.
 
 ## Software Setup
