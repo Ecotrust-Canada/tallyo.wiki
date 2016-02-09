@@ -22,4 +22,4 @@ The following hardware is supported at present.
 
 ScanThis requires a Linux server as an application server.
 
-See the README file for a new software installation.
+See the (https://github.com/Ecotrust-Canada/scanthis/blob/master/README.md)[README] file for a new software installation.
