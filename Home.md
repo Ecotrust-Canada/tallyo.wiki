@@ -20,6 +20,6 @@ The following hardware is supported at present.
 
 ## Software Setup
 
-ScanThis requires a Linux server as an application server.
+ScanThis requires a Linux server as an application server. You can install the ScanThis software stack manually or using Docker.
 
 See the [README](https://github.com/Ecotrust-Canada/scanthis/blob/master/README.md) file for a new software installation.
