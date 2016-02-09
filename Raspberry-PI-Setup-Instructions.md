@@ -13,7 +13,11 @@ The Raspberry PI module provides an all-in-one print server, scale server, and p
 If the Pi is hosting a printer you must also configure a print queue in CUPS for that (These instructions assume a Zebra GC420 series printer, for other printers the instructions may vary slightly):
   * go to https://<ip_address_of_pi>:631/admin
   * click "add printer", (a dialog may pop up asking for a user and password use username=root password=raspberry)
-  * 
+  * Select the printer named something like "Zebra Technologies ZTC ...." under Local Printers
+  * On the next screen set the name to something short like "zpl" (take note of this, it is needed later to send print jobs)
+  * click continue
+  * on the next screen under "Model" select "Zebra ZPL Label Printer" and click "Add printer"
+  * now the printer is installed. ssh into the Pi as root and run the command "lbu commit" to save the printer config.
 
 ```
 wget http://ecocloud.ca/index.php/s/c6BHZm1j5TrcoDb/download
